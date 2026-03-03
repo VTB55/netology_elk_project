@@ -20,4 +20,6 @@ logstash.conf
 filebeat.yml
 <img width="1139" height="209" alt="image" src="https://github.com/user-attachments/assets/560ff45b-0422-4b32-bfc2-2869aa4a9c67" />
 
+# Задание 2
+<img width="1943" height="1280" alt="image" src="https://github.com/user-attachments/assets/b61a8b2a-a47a-4181-85e4-6fd84eca330d" />
 
